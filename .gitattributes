@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.wav binary
+*.sf3 binary
+*.ttf binary
+*.jpg binary
+*.png binary
+*.bin binary
+assets/soundfont/*.md -text
+third_party/** -text linguist-vendored

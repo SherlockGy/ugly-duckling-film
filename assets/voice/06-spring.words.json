@@ -1,0 +1,1144 @@
+[
+	{
+		"text": "滴答，滴答，冰化了。第一朵小花，顶开了雪。",
+		"pronounce_text": "滴答，滴答，冰化了。第一朵小花，顶开了雪。",
+		"time_begin": 0,
+		"time_end": 6587.34693877551,
+		"text_begin": 0,
+		"text_end": 21,
+		"pronounce_text_begin": 0,
+		"pronounce_text_end": 21,
+		"timestamped_words": [
+			{
+				"word": "滴",
+				"word_begin": 0,
+				"word_end": 1,
+				"pronounce_word": "滴",
+				"pronounce_word_begin": 0,
+				"pronounce_word_end": 1,
+				"time_begin": 49.61240310077519,
+				"time_end": 198.44961240310076
+			},
+			{
+				"word": "答",
+				"word_begin": 1,
+				"word_end": 2,
+				"pronounce_word": "答",
+				"pronounce_word_begin": 1,
+				"pronounce_word_end": 2,
+				"time_begin": 198.44961240310076,
+				"time_end": 396.8992248062015
+			},
+			{
+				"word": "，",
+				"word_begin": 2,
+				"word_end": 3,
+				"pronounce_word": "，",
+				"pronounce_word_begin": 2,
+				"pronounce_word_end": 3,
+				"time_begin": 396.8992248062015,
+				"time_end": 446.51162790697674
+			},
+			{
+				"word": "滴",
+				"word_begin": 3,
+				"word_end": 4,
+				"pronounce_word": "滴",
+				"pronounce_word_begin": 3,
+				"pronounce_word_end": 4,
+				"time_begin": 446.51162790697674,
+				"time_end": 1041.860465116279
+			},
+			{
+				"word": "答",
+				"word_begin": 4,
+				"word_end": 5,
+				"pronounce_word": "答",
+				"pronounce_word_begin": 4,
+				"pronounce_word_end": 5,
+				"time_begin": 1041.860465116279,
+				"time_end": 1488.3720930232557
+			},
+			{
+				"word": "，",
+				"word_begin": 5,
+				"word_end": 6,
+				"pronounce_word": "，",
+				"pronounce_word_begin": 5,
+				"pronounce_word_end": 6,
+				"time_begin": 1488.3720930232557,
+				"time_end": 1537.984496124031
+			},
+			{
+				"word": "冰",
+				"word_begin": 6,
+				"word_end": 7,
+				"pronounce_word": "冰",
+				"pronounce_word_begin": 6,
+				"pronounce_word_end": 7,
+				"time_begin": 1537.984496124031,
+				"time_end": 2083.720930232558
+			},
+			{
+				"word": "化",
+				"word_begin": 7,
+				"word_end": 8,
+				"pronounce_word": "化",
+				"pronounce_word_begin": 7,
+				"pronounce_word_end": 8,
+				"time_begin": 2083.720930232558,
+				"time_end": 2679.0697674418607
+			},
+			{
+				"word": "了",
+				"word_begin": 8,
+				"word_end": 9,
+				"pronounce_word": "了",
+				"pronounce_word_begin": 8,
+				"pronounce_word_end": 9,
+				"time_begin": 2679.0697674418607,
+				"time_end": 2927.131782945736
+			},
+			{
+				"word": "。",
+				"word_begin": 9,
+				"word_end": 10,
+				"pronounce_word": "。",
+				"pronounce_word_begin": 9,
+				"pronounce_word_end": 10,
+				"time_begin": 2927.131782945736,
+				"time_end": 3125.581395348837
+			},
+			{
+				"word": "第",
+				"word_begin": 10,
+				"word_end": 11,
+				"pronounce_word": "第",
+				"pronounce_word_begin": 10,
+				"pronounce_word_end": 11,
+				"time_begin": 3125.581395348837,
+				"time_end": 3869.767441860465
+			},
+			{
+				"word": "一",
+				"word_begin": 11,
+				"word_end": 12,
+				"pronounce_word": "一",
+				"pronounce_word_begin": 11,
+				"pronounce_word_end": 12,
+				"time_begin": 3869.767441860465,
+				"time_end": 4316.279069767442
+			},
+			{
+				"word": "朵",
+				"word_begin": 12,
+				"word_end": 13,
+				"pronounce_word": "朵",
+				"pronounce_word_begin": 12,
+				"pronounce_word_end": 13,
+				"time_begin": 4316.279069767442,
+				"time_end": 4415.503875968992
+			},
+			{
+				"word": "小",
+				"word_begin": 13,
+				"word_end": 14,
+				"pronounce_word": "小",
+				"pronounce_word_begin": 13,
+				"pronounce_word_end": 14,
+				"time_begin": 4415.503875968992,
+				"time_end": 4613.9534883720935
+			},
+			{
+				"word": "花",
+				"word_begin": 14,
+				"word_end": 15,
+				"pronounce_word": "花",
+				"pronounce_word_begin": 14,
+				"pronounce_word_end": 15,
+				"time_begin": 4613.9534883720935,
+				"time_end": 4862.0155038759685
+			},
+			{
+				"word": "，",
+				"word_begin": 15,
+				"word_end": 16,
+				"pronounce_word": "，",
+				"pronounce_word_begin": 15,
+				"pronounce_word_end": 16,
+				"time_begin": 4862.0155038759685,
+				"time_end": 4911.627906976744
+			},
+			{
+				"word": "顶",
+				"word_begin": 16,
+				"word_end": 17,
+				"pronounce_word": "顶",
+				"pronounce_word_begin": 16,
+				"pronounce_word_end": 17,
+				"time_begin": 4911.627906976744,
+				"time_end": 5457.364341085271
+			},
+			{
+				"word": "开",
+				"word_begin": 17,
+				"word_end": 18,
+				"pronounce_word": "开",
+				"pronounce_word_begin": 17,
+				"pronounce_word_end": 18,
+				"time_begin": 5457.364341085271,
+				"time_end": 5755.038759689924
+			},
+			{
+				"word": "了",
+				"word_begin": 18,
+				"word_end": 19,
+				"pronounce_word": "了",
+				"pronounce_word_begin": 18,
+				"pronounce_word_end": 19,
+				"time_begin": 5755.038759689924,
+				"time_end": 6003.100775193798
+			},
+			{
+				"word": "雪",
+				"word_begin": 19,
+				"word_end": 20,
+				"pronounce_word": "雪",
+				"pronounce_word_begin": 19,
+				"pronounce_word_end": 20,
+				"time_begin": 6003.100775193798,
+				"time_end": 6151.937984496124
+			},
+			{
+				"word": "。",
+				"word_begin": 20,
+				"word_end": 21,
+				"pronounce_word": "。",
+				"pronounce_word_begin": 20,
+				"pronounce_word_end": 21,
+				"time_begin": 6151.937984496124,
+				"time_end": 6449.612403100776
+			}
+		]
+	},
+	{
+		"text": "丑小鸭伸了伸翅膀。咦？翅膀怎么变得这么大，这么有力气？",
+		"pronounce_text": "丑小鸭伸了伸翅膀。咦？翅膀怎么变得这么大，这么有力气？",
+		"time_begin": 7887.34693877551,
+		"time_end": 13731.655328798186,
+		"text_begin": 28,
+		"text_end": 55,
+		"pronounce_text_begin": 21,
+		"pronounce_text_end": 48,
+		"timestamped_words": [
+			{
+				"word": "丑",
+				"word_begin": 28,
+				"word_end": 29,
+				"pronounce_word": "丑",
+				"pronounce_word_begin": 21,
+				"pronounce_word_end": 22,
+				"time_begin": 7936.959341876285,
+				"time_end": 8085.7965511786115
+			},
+			{
+				"word": "小",
+				"word_begin": 29,
+				"word_end": 30,
+				"pronounce_word": "小",
+				"pronounce_word_begin": 22,
+				"pronounce_word_end": 23,
+				"time_begin": 8085.7965511786115,
+				"time_end": 8333.858566682487
+			},
+			{
+				"word": "鸭",
+				"word_begin": 30,
+				"word_end": 31,
+				"pronounce_word": "鸭",
+				"pronounce_word_begin": 23,
+				"pronounce_word_end": 24,
+				"time_begin": 8333.858566682487,
+				"time_end": 8532.308179085589
+			},
+			{
+				"word": "伸",
+				"word_begin": 31,
+				"word_end": 32,
+				"pronounce_word": "伸",
+				"pronounce_word_begin": 24,
+				"pronounce_word_end": 25,
+				"time_begin": 8532.308179085589,
+				"time_end": 8829.98259769024
+			},
+			{
+				"word": "了",
+				"word_begin": 32,
+				"word_end": 33,
+				"pronounce_word": "了",
+				"pronounce_word_begin": 25,
+				"pronounce_word_end": 26,
+				"time_begin": 8829.98259769024,
+				"time_end": 9028.43221009334
+			},
+			{
+				"word": "伸",
+				"word_begin": 33,
+				"word_end": 34,
+				"pronounce_word": "伸",
+				"pronounce_word_begin": 26,
+				"pronounce_word_end": 27,
+				"time_begin": 9028.43221009334,
+				"time_end": 9177.269419395665
+			},
+			{
+				"word": "翅",
+				"word_begin": 34,
+				"word_end": 35,
+				"pronounce_word": "翅",
+				"pronounce_word_begin": 27,
+				"pronounce_word_end": 28,
+				"time_begin": 9177.269419395665,
+				"time_end": 9375.719031798766
+			},
+			{
+				"word": "膀",
+				"word_begin": 35,
+				"word_end": 36,
+				"pronounce_word": "膀",
+				"pronounce_word_begin": 28,
+				"pronounce_word_end": 29,
+				"time_begin": 9375.719031798766,
+				"time_end": 9723.005853504194
+			},
+			{
+				"word": "。",
+				"word_begin": 36,
+				"word_end": 37,
+				"pronounce_word": "。",
+				"pronounce_word_begin": 29,
+				"pronounce_word_end": 30,
+				"time_begin": 9723.005853504194,
+				"time_end": 9822.230659705743
+			},
+			{
+				"word": "咦",
+				"word_begin": 37,
+				"word_end": 38,
+				"pronounce_word": "咦",
+				"pronounce_word_begin": 30,
+				"pronounce_word_end": 31,
+				"time_begin": 9822.230659705743,
+				"time_end": 10020.680272108844
+			},
+			{
+				"word": "？",
+				"word_begin": 38,
+				"word_end": 39,
+				"pronounce_word": "？",
+				"pronounce_word_begin": 31,
+				"pronounce_word_end": 32,
+				"time_begin": 10020.680272108844,
+				"time_end": 10318.354690713495
+			},
+			{
+				"word": "翅",
+				"word_begin": 39,
+				"word_end": 40,
+				"pronounce_word": "翅",
+				"pronounce_word_begin": 32,
+				"pronounce_word_end": 33,
+				"time_begin": 10318.354690713495,
+				"time_end": 10864.091124822022
+			},
+			{
+				"word": "膀",
+				"word_begin": 40,
+				"word_end": 41,
+				"pronounce_word": "膀",
+				"pronounce_word_begin": 33,
+				"pronounce_word_end": 34,
+				"time_begin": 10864.091124822022,
+				"time_end": 11112.153140325898
+			},
+			{
+				"word": "怎",
+				"word_begin": 41,
+				"word_end": 42,
+				"pronounce_word": "怎",
+				"pronounce_word_begin": 34,
+				"pronounce_word_end": 35,
+				"time_begin": 11112.153140325898,
+				"time_end": 11310.602752728999
+			},
+			{
+				"word": "么",
+				"word_begin": 42,
+				"word_end": 43,
+				"pronounce_word": "么",
+				"pronounce_word_begin": 35,
+				"pronounce_word_end": 36,
+				"time_begin": 11310.602752728999,
+				"time_end": 11459.439962031323
+			},
+			{
+				"word": "变",
+				"word_begin": 43,
+				"word_end": 44,
+				"pronounce_word": "变",
+				"pronounce_word_begin": 36,
+				"pronounce_word_end": 37,
+				"time_begin": 11459.439962031323,
+				"time_end": 11608.27717133365
+			},
+			{
+				"word": "得",
+				"word_begin": 44,
+				"word_end": 45,
+				"pronounce_word": "得",
+				"pronounce_word_begin": 37,
+				"pronounce_word_end": 38,
+				"time_begin": 11608.27717133365,
+				"time_end": 11757.114380635976
+			},
+			{
+				"word": "这",
+				"word_begin": 45,
+				"word_end": 46,
+				"pronounce_word": "这",
+				"pronounce_word_begin": 38,
+				"pronounce_word_end": 39,
+				"time_begin": 11757.114380635976,
+				"time_end": 11856.339186837526
+			},
+			{
+				"word": "么",
+				"word_begin": 46,
+				"word_end": 47,
+				"pronounce_word": "么",
+				"pronounce_word_begin": 39,
+				"pronounce_word_end": 40,
+				"time_begin": 11856.339186837526,
+				"time_end": 12005.17639613985
+			},
+			{
+				"word": "大",
+				"word_begin": 47,
+				"word_end": 48,
+				"pronounce_word": "大",
+				"pronounce_word_begin": 40,
+				"pronounce_word_end": 41,
+				"time_begin": 12005.17639613985,
+				"time_end": 12104.401202341402
+			},
+			{
+				"word": "，",
+				"word_begin": 48,
+				"word_end": 49,
+				"pronounce_word": "，",
+				"pronounce_word_begin": 41,
+				"pronounce_word_end": 42,
+				"time_begin": 12104.401202341402,
+				"time_end": 12154.013605442178
+			},
+			{
+				"word": "这",
+				"word_begin": 49,
+				"word_end": 50,
+				"pronounce_word": "这",
+				"pronounce_word_begin": 42,
+				"pronounce_word_end": 43,
+				"time_begin": 12154.013605442178,
+				"time_end": 12600.525233349152
+			},
+			{
+				"word": "么",
+				"word_begin": 50,
+				"word_end": 51,
+				"pronounce_word": "么",
+				"pronounce_word_begin": 43,
+				"pronounce_word_end": 44,
+				"time_begin": 12600.525233349152,
+				"time_end": 12798.974845752255
+			},
+			{
+				"word": "有",
+				"word_begin": 51,
+				"word_end": 52,
+				"pronounce_word": "有",
+				"pronounce_word_begin": 44,
+				"pronounce_word_end": 45,
+				"time_begin": 12798.974845752255,
+				"time_end": 12947.81205505458
+			},
+			{
+				"word": "力",
+				"word_begin": 52,
+				"word_end": 53,
+				"pronounce_word": "力",
+				"pronounce_word_begin": 45,
+				"pronounce_word_end": 46,
+				"time_begin": 12947.81205505458,
+				"time_end": 13096.649264356904
+			},
+			{
+				"word": "气",
+				"word_begin": 53,
+				"word_end": 54,
+				"pronounce_word": "气",
+				"pronounce_word_begin": 46,
+				"pronounce_word_end": 47,
+				"time_begin": 13096.649264356904,
+				"time_end": 13245.486473659232
+			},
+			{
+				"word": "？",
+				"word_begin": 54,
+				"word_end": 55,
+				"pronounce_word": "？",
+				"pronounce_word_begin": 47,
+				"pronounce_word_end": 48,
+				"time_begin": 13245.486473659232,
+				"time_end": 13295.098876760007
+			}
+		]
+	},
+	{
+		"text": "他轻轻一扇，",
+		"pronounce_text": "他轻轻一扇，",
+		"time_begin": 15031.655328798186,
+		"time_end": 16464.172335600906,
+		"text_begin": 62,
+		"text_end": 68,
+		"pronounce_text_begin": 48,
+		"pronounce_text_end": 54,
+		"timestamped_words": [
+			{
+				"word": "他",
+				"word_begin": 62,
+				"word_end": 63,
+				"pronounce_word": "他",
+				"pronounce_word_begin": 48,
+				"pronounce_word_end": 49,
+				"time_begin": 15081.26773189896,
+				"time_end": 15230.104941201287
+			},
+			{
+				"word": "轻",
+				"word_begin": 63,
+				"word_end": 64,
+				"pronounce_word": "轻",
+				"pronounce_word_begin": 49,
+				"pronounce_word_end": 50,
+				"time_begin": 15230.104941201287,
+				"time_end": 15428.554553604388
+			},
+			{
+				"word": "轻",
+				"word_begin": 64,
+				"word_end": 65,
+				"pronounce_word": "轻",
+				"pronounce_word_begin": 50,
+				"pronounce_word_end": 51,
+				"time_begin": 15428.554553604388,
+				"time_end": 15627.004166007488
+			},
+			{
+				"word": "一",
+				"word_begin": 65,
+				"word_end": 66,
+				"pronounce_word": "一",
+				"pronounce_word_begin": 51,
+				"pronounce_word_end": 52,
+				"time_begin": 15627.004166007488,
+				"time_end": 15775.841375309814
+			},
+			{
+				"word": "扇",
+				"word_begin": 66,
+				"word_end": 67,
+				"pronounce_word": "扇",
+				"pronounce_word_begin": 52,
+				"pronounce_word_end": 53,
+				"time_begin": 15775.841375309814,
+				"time_end": 15924.67858461214
+			},
+			{
+				"word": "，",
+				"word_begin": 67,
+				"word_end": 68,
+				"pronounce_word": "，",
+				"pronounce_word_begin": 53,
+				"pronounce_word_end": 54,
+				"time_begin": 15924.67858461214,
+				"time_end": 15974.290987712915
+			}
+		]
+	},
+	{
+		"text": "飞起来了！",
+		"pronounce_text": "飞起来了！",
+		"time_begin": 16914.172335600906,
+		"time_end": 18195.759637188206,
+		"text_begin": 76,
+		"text_end": 81,
+		"pronounce_text_begin": 54,
+		"pronounce_text_end": 59,
+		"timestamped_words": [
+			{
+				"word": "飞",
+				"word_begin": 76,
+				"word_end": 77,
+				"pronounce_word": "飞",
+				"pronounce_word_begin": 54,
+				"pronounce_word_end": 55,
+				"time_begin": 16963.78473870168,
+				"time_end": 17162.23435110478
+			},
+			{
+				"word": "起",
+				"word_begin": 77,
+				"word_end": 78,
+				"pronounce_word": "起",
+				"pronounce_word_begin": 55,
+				"pronounce_word_end": 56,
+				"time_begin": 17162.23435110478,
+				"time_end": 17459.908769709433
+			},
+			{
+				"word": "来",
+				"word_begin": 78,
+				"word_end": 79,
+				"pronounce_word": "来",
+				"pronounce_word_begin": 56,
+				"pronounce_word_end": 57,
+				"time_begin": 17459.908769709433,
+				"time_end": 17658.358382112536
+			},
+			{
+				"word": "了",
+				"word_begin": 79,
+				"word_end": 80,
+				"pronounce_word": "了",
+				"pronounce_word_begin": 57,
+				"pronounce_word_end": 58,
+				"time_begin": 17658.358382112536,
+				"time_end": 17856.807994515635
+			},
+			{
+				"word": "！",
+				"word_begin": 80,
+				"word_end": 81,
+				"pronounce_word": "！",
+				"pronounce_word_begin": 58,
+				"pronounce_word_end": 59,
+				"time_begin": 17856.807994515635,
+				"time_end": 18055.257606918734
+			}
+		]
+	},
+	{
+		"text": "他飞过小溪，飞过草地，飞回了小时候的池塘。",
+		"pronounce_text": "他飞过小溪，飞过草地，飞回了小时候的池塘。",
+		"time_begin": 19495.759637188206,
+		"time_end": 24550.589569160995,
+		"text_begin": 88,
+		"text_end": 109,
+		"pronounce_text_begin": 59,
+		"pronounce_text_end": 80,
+		"timestamped_words": [
+			{
+				"word": "他",
+				"word_begin": 88,
+				"word_end": 89,
+				"pronounce_word": "他",
+				"pronounce_word_begin": 59,
+				"pronounce_word_end": 60,
+				"time_begin": 19545.37204028898,
+				"time_end": 19694.209249591306
+			},
+			{
+				"word": "飞",
+				"word_begin": 89,
+				"word_end": 90,
+				"pronounce_word": "飞",
+				"pronounce_word_begin": 60,
+				"pronounce_word_end": 61,
+				"time_begin": 19694.209249591306,
+				"time_end": 19892.65886199441
+			},
+			{
+				"word": "过",
+				"word_begin": 90,
+				"word_end": 91,
+				"pronounce_word": "过",
+				"pronounce_word_begin": 61,
+				"pronounce_word_end": 62,
+				"time_begin": 19892.65886199441,
+				"time_end": 20041.496071296733
+			},
+			{
+				"word": "小",
+				"word_begin": 91,
+				"word_end": 92,
+				"pronounce_word": "小",
+				"pronounce_word_begin": 62,
+				"pronounce_word_end": 63,
+				"time_begin": 20041.496071296733,
+				"time_end": 20239.945683699836
+			},
+			{
+				"word": "溪",
+				"word_begin": 92,
+				"word_end": 93,
+				"pronounce_word": "溪",
+				"pronounce_word_begin": 63,
+				"pronounce_word_end": 64,
+				"time_begin": 20239.945683699836,
+				"time_end": 20438.395296102935
+			},
+			{
+				"word": "，",
+				"word_begin": 93,
+				"word_end": 94,
+				"pronounce_word": "，",
+				"pronounce_word_begin": 64,
+				"pronounce_word_end": 65,
+				"time_begin": 20438.395296102935,
+				"time_end": 20488.00769920371
+			},
+			{
+				"word": "飞",
+				"word_begin": 94,
+				"word_end": 95,
+				"pronounce_word": "飞",
+				"pronounce_word_begin": 65,
+				"pronounce_word_end": 66,
+				"time_begin": 20488.00769920371,
+				"time_end": 21132.968939513787
+			},
+			{
+				"word": "过",
+				"word_begin": 95,
+				"word_end": 96,
+				"pronounce_word": "过",
+				"pronounce_word_begin": 66,
+				"pronounce_word_end": 67,
+				"time_begin": 21132.968939513787,
+				"time_end": 21381.030955017664
+			},
+			{
+				"word": "草",
+				"word_begin": 96,
+				"word_end": 97,
+				"pronounce_word": "草",
+				"pronounce_word_begin": 67,
+				"pronounce_word_end": 68,
+				"time_begin": 21381.030955017664,
+				"time_end": 21529.86816431999
+			},
+			{
+				"word": "地",
+				"word_begin": 97,
+				"word_end": 98,
+				"pronounce_word": "地",
+				"pronounce_word_begin": 68,
+				"pronounce_word_end": 69,
+				"time_begin": 21529.86816431999,
+				"time_end": 21777.930179823867
+			},
+			{
+				"word": "，",
+				"word_begin": 98,
+				"word_end": 99,
+				"pronounce_word": "，",
+				"pronounce_word_begin": 69,
+				"pronounce_word_end": 70,
+				"time_begin": 21777.930179823867,
+				"time_end": 21827.54258292464
+			},
+			{
+				"word": "飞",
+				"word_begin": 99,
+				"word_end": 100,
+				"pronounce_word": "飞",
+				"pronounce_word_begin": 70,
+				"pronounce_word_end": 71,
+				"time_begin": 21827.54258292464,
+				"time_end": 22571.728629436268
+			},
+			{
+				"word": "回",
+				"word_begin": 100,
+				"word_end": 101,
+				"pronounce_word": "回",
+				"pronounce_word_begin": 71,
+				"pronounce_word_end": 72,
+				"time_begin": 22571.728629436268,
+				"time_end": 22869.40304804092
+			},
+			{
+				"word": "了",
+				"word_begin": 101,
+				"word_end": 102,
+				"pronounce_word": "了",
+				"pronounce_word_begin": 72,
+				"pronounce_word_end": 73,
+				"time_begin": 22869.40304804092,
+				"time_end": 23018.240257343245
+			},
+			{
+				"word": "小",
+				"word_begin": 102,
+				"word_end": 103,
+				"pronounce_word": "小",
+				"pronounce_word_begin": 73,
+				"pronounce_word_end": 74,
+				"time_begin": 23018.240257343245,
+				"time_end": 23167.07746664557
+			},
+			{
+				"word": "时",
+				"word_begin": 103,
+				"word_end": 104,
+				"pronounce_word": "时",
+				"pronounce_word_begin": 74,
+				"pronounce_word_end": 75,
+				"time_begin": 23167.07746664557,
+				"time_end": 23415.139482149447
+			},
+			{
+				"word": "候",
+				"word_begin": 104,
+				"word_end": 105,
+				"pronounce_word": "候",
+				"pronounce_word_begin": 75,
+				"pronounce_word_end": 76,
+				"time_begin": 23415.139482149447,
+				"time_end": 23563.97669145177
+			},
+			{
+				"word": "的",
+				"word_begin": 105,
+				"word_end": 106,
+				"pronounce_word": "的",
+				"pronounce_word_begin": 76,
+				"pronounce_word_end": 77,
+				"time_begin": 23563.97669145177,
+				"time_end": 23613.589094552546
+			},
+			{
+				"word": "池",
+				"word_begin": 106,
+				"word_end": 107,
+				"pronounce_word": "池",
+				"pronounce_word_begin": 77,
+				"pronounce_word_end": 78,
+				"time_begin": 23613.589094552546,
+				"time_end": 23861.651110056424
+			},
+			{
+				"word": "塘",
+				"word_begin": 107,
+				"word_end": 108,
+				"pronounce_word": "塘",
+				"pronounce_word_begin": 78,
+				"pronounce_word_end": 79,
+				"time_begin": 23861.651110056424,
+				"time_end": 24060.100722459523
+			},
+			{
+				"word": "。",
+				"word_begin": 108,
+				"word_end": 109,
+				"pronounce_word": "。",
+				"pronounce_word_begin": 79,
+				"pronounce_word_end": 80,
+				"time_begin": 24060.100722459523,
+				"time_end": 24357.775141064176
+			}
+		]
+	},
+	{
+		"text": "池塘里，正游着那群雪白的大鸟。他有点儿害怕，低下了头。",
+		"pronounce_text": "池塘里，正游着那群雪白的大鸟。他有点儿害怕，低下了头。",
+		"time_begin": 25850.566893424035,
+		"time_end": 31799.365079365078,
+		"text_begin": 116,
+		"text_end": 143,
+		"pronounce_text_begin": 80,
+		"pronounce_text_end": 107,
+		"timestamped_words": [
+			{
+				"word": "池",
+				"word_begin": 116,
+				"word_end": 117,
+				"pronounce_word": "池",
+				"pronounce_word_begin": 80,
+				"pronounce_word_end": 81,
+				"time_begin": 25900.17929652481,
+				"time_end": 26197.853715129462
+			},
+			{
+				"word": "塘",
+				"word_begin": 117,
+				"word_end": 118,
+				"pronounce_word": "塘",
+				"pronounce_word_begin": 81,
+				"pronounce_word_end": 82,
+				"time_begin": 26197.853715129462,
+				"time_end": 26396.30332753256
+			},
+			{
+				"word": "里",
+				"word_begin": 118,
+				"word_end": 119,
+				"pronounce_word": "里",
+				"pronounce_word_begin": 82,
+				"pronounce_word_end": 83,
+				"time_begin": 26396.30332753256,
+				"time_end": 26545.140536834886
+			},
+			{
+				"word": "，",
+				"word_begin": 119,
+				"word_end": 120,
+				"pronounce_word": "，",
+				"pronounce_word_begin": 83,
+				"pronounce_word_end": 84,
+				"time_begin": 26545.140536834886,
+				"time_end": 26594.752939935664
+			},
+			{
+				"word": "正",
+				"word_begin": 120,
+				"word_end": 121,
+				"pronounce_word": "正",
+				"pronounce_word_begin": 84,
+				"pronounce_word_end": 85,
+				"time_begin": 26594.752939935664,
+				"time_end": 27140.48937404419
+			},
+			{
+				"word": "游",
+				"word_begin": 121,
+				"word_end": 122,
+				"pronounce_word": "游",
+				"pronounce_word_begin": 85,
+				"pronounce_word_end": 86,
+				"time_begin": 27140.48937404419,
+				"time_end": 27338.93898644729
+			},
+			{
+				"word": "着",
+				"word_begin": 122,
+				"word_end": 123,
+				"pronounce_word": "着",
+				"pronounce_word_begin": 86,
+				"pronounce_word_end": 87,
+				"time_begin": 27338.93898644729,
+				"time_end": 27636.613405051943
+			},
+			{
+				"word": "那",
+				"word_begin": 123,
+				"word_end": 124,
+				"pronounce_word": "那",
+				"pronounce_word_begin": 87,
+				"pronounce_word_end": 88,
+				"time_begin": 27636.613405051943,
+				"time_end": 27735.838211253493
+			},
+			{
+				"word": "群",
+				"word_begin": 124,
+				"word_end": 125,
+				"pronounce_word": "群",
+				"pronounce_word_begin": 88,
+				"pronounce_word_end": 89,
+				"time_begin": 27735.838211253493,
+				"time_end": 27983.900226757367
+			},
+			{
+				"word": "雪",
+				"word_begin": 125,
+				"word_end": 126,
+				"pronounce_word": "雪",
+				"pronounce_word_begin": 89,
+				"pronounce_word_end": 90,
+				"time_begin": 27983.900226757367,
+				"time_end": 28231.962242261245
+			},
+			{
+				"word": "白",
+				"word_begin": 126,
+				"word_end": 127,
+				"pronounce_word": "白",
+				"pronounce_word_begin": 90,
+				"pronounce_word_end": 91,
+				"time_begin": 28231.962242261245,
+				"time_end": 28529.636660865894
+			},
+			{
+				"word": "的",
+				"word_begin": 127,
+				"word_end": 128,
+				"pronounce_word": "的",
+				"pronounce_word_begin": 91,
+				"pronounce_word_end": 92,
+				"time_begin": 28529.636660865894,
+				"time_end": 28579.249063966672
+			},
+			{
+				"word": "大",
+				"word_begin": 128,
+				"word_end": 129,
+				"pronounce_word": "大",
+				"pronounce_word_begin": 92,
+				"pronounce_word_end": 93,
+				"time_begin": 28579.249063966672,
+				"time_end": 28777.69867636977
+			},
+			{
+				"word": "鸟",
+				"word_begin": 129,
+				"word_end": 130,
+				"pronounce_word": "鸟",
+				"pronounce_word_begin": 93,
+				"pronounce_word_end": 94,
+				"time_begin": 28777.69867636977,
+				"time_end": 29025.76069187365
+			},
+			{
+				"word": "。",
+				"word_begin": 130,
+				"word_end": 131,
+				"pronounce_word": "。",
+				"pronounce_word_begin": 94,
+				"pronounce_word_end": 95,
+				"time_begin": 29025.76069187365,
+				"time_end": 29174.597901175974
+			},
+			{
+				"word": "他",
+				"word_begin": 131,
+				"word_end": 132,
+				"pronounce_word": "他",
+				"pronounce_word_begin": 95,
+				"pronounce_word_end": 96,
+				"time_begin": 29174.597901175974,
+				"time_end": 29670.721932183726
+			},
+			{
+				"word": "有",
+				"word_begin": 132,
+				"word_end": 133,
+				"pronounce_word": "有",
+				"pronounce_word_begin": 96,
+				"pronounce_word_end": 97,
+				"time_begin": 29670.721932183726,
+				"time_end": 29918.7839476876
+			},
+			{
+				"word": "点",
+				"word_begin": 133,
+				"word_end": 134,
+				"pronounce_word": "点",
+				"pronounce_word_begin": 97,
+				"pronounce_word_end": 98,
+				"time_begin": 29918.7839476876,
+				"time_end": 30067.621156989924
+			},
+			{
+				"word": "儿",
+				"word_begin": 134,
+				"word_end": 135,
+				"pronounce_word": "儿",
+				"pronounce_word_begin": 98,
+				"pronounce_word_end": 99,
+				"time_begin": 30067.621156989924,
+				"time_end": 30216.458366292252
+			},
+			{
+				"word": "害",
+				"word_begin": 135,
+				"word_end": 136,
+				"pronounce_word": "害",
+				"pronounce_word_begin": 99,
+				"pronounce_word_end": 100,
+				"time_begin": 30216.458366292252,
+				"time_end": 30315.683172493802
+			},
+			{
+				"word": "怕",
+				"word_begin": 136,
+				"word_end": 137,
+				"pronounce_word": "怕",
+				"pronounce_word_begin": 100,
+				"pronounce_word_end": 101,
+				"time_begin": 30315.683172493802,
+				"time_end": 30464.52038179613
+			},
+			{
+				"word": "，",
+				"word_begin": 137,
+				"word_end": 138,
+				"pronounce_word": "，",
+				"pronounce_word_begin": 101,
+				"pronounce_word_end": 102,
+				"time_begin": 30464.52038179613,
+				"time_end": 30514.1327848969
+			},
+			{
+				"word": "低",
+				"word_begin": 138,
+				"word_end": 139,
+				"pronounce_word": "低",
+				"pronounce_word_begin": 102,
+				"pronounce_word_end": 103,
+				"time_begin": 30514.1327848969,
+				"time_end": 30960.64441280388
+			},
+			{
+				"word": "下",
+				"word_begin": 139,
+				"word_end": 140,
+				"pronounce_word": "下",
+				"pronounce_word_begin": 103,
+				"pronounce_word_end": 104,
+				"time_begin": 30960.64441280388,
+				"time_end": 31208.706428307756
+			},
+			{
+				"word": "了",
+				"word_begin": 140,
+				"word_end": 141,
+				"pronounce_word": "了",
+				"pronounce_word_begin": 104,
+				"pronounce_word_end": 105,
+				"time_begin": 31208.706428307756,
+				"time_end": 31357.54363761008
+			},
+			{
+				"word": "头",
+				"word_begin": 141,
+				"word_end": 142,
+				"pronounce_word": "头",
+				"pronounce_word_begin": 105,
+				"pronounce_word_end": 106,
+				"time_begin": 31357.54363761008,
+				"time_end": 31456.76844381163
+			},
+			{
+				"word": "。",
+				"word_begin": 142,
+				"word_end": 143,
+				"pronounce_word": "。",
+				"pronounce_word_begin": 106,
+				"pronounce_word_end": 107,
+				"time_begin": 31456.76844381163,
+				"time_end": 31704.830459315508
+			}
+		]
+	}
+]
