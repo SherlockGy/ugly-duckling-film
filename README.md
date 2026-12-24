@@ -4,7 +4,7 @@
 
 [![鸭妈妈带着四只小黄鸭和小灰游过池塘](docs/images/hero.jpg)](https://github.com/SherlockGy/ugly-duckling-film/releases/tag/v1.0.0)
 
-**[下载 4K 成片 ↗](https://github.com/SherlockGy/ugly-duckling-film/releases/tag/v1.0.0)**　·　[构思](#构思)　·　[技术方案](#技术方案)　·　[编译与复现](#编译与复现)　·　[目录](#目录)　·　[素材与授权](#素材与授权)
+**[下载 4K 成片 · 1.95 GiB ↗](https://github.com/SherlockGy/ugly-duckling-film/releases/download/v1.0.0/Ugly-Duckling-4K.mp4)**　·　[构思](#构思)　·　[技术方案](#技术方案)　·　[编译与复现](#编译与复现)　·　[目录](#目录)　·　[素材与授权](#素材与授权)
 
 这是一部给孩子看的动画短片，根据安徒生童话《丑小鸭》改编。全片 39 个镜头、6,828 帧，画面由一套自己写的渲染器生成：角色和场景先用公式建成三维形体，再在表面铺上几十万到上百万笔颜料，逐帧打光、逐笔画出来。
 
